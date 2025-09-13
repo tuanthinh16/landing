@@ -1,0 +1,119 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "products": "Products",
+        "admin": "Admin",
+        "contacts": "Contacts"
+    },
+    "hero": {
+        "title": "Scan Solution",
+        "subtitle": "Trusted partner in printing & advertising equipment",
+        "description": "Advanced technology - Superior quality",
+        "exploreProducts": "Explore Products",
+        "learnMore": "Learn More",
+        "stats": {
+            "years": "Years of experience",
+            "customers": "Trusted customers",
+            "support": "Technical support"
+        }
+    },
+    "products": {
+        "title": "Our Products",
+        "subtitle": "Explore our collection of high-quality printing and advertising equipment",
+        "featured": "Featured Products",
+        "featuredDescription": "Discover the most advanced printing equipment with cutting-edge technology",
+        "viewDetails": "View Details",
+        "buyNow": "Buy Now",
+        "search": "Search products...",
+        "searchPlaceholder": "Search by product name...",
+        "noResults": {
+            "title": "No products found",
+            "description": "Try searching with different keywords or view all products"
+        },
+        "allProducts": "All Products",
+        "ourProducts": "Our Products",
+        "categories": {
+            "all": "All",
+            "scanner": "Scanners",
+            "printer": "Printers",
+            "multifunction": "Multifunction"
+        }
+    },
+    "gallery": {
+        "title": "Featured Product Gallery",
+        "description": "Explore real images of our equipment and work processes",
+        "pause": "Pause",
+        "auto": "Auto",
+        "stats": {
+            "projects": "Completed projects",
+            "equipment": "Modern equipment",
+            "support": "Technical support",
+            "satisfaction": "Customer satisfaction"
+        }
+    },
+    "about": {
+        "title": "About Scan Solution",
+        "description": "We specialize in providing high-quality printing and advertising equipment with over 10 years of industry experience.",
+        "features": {
+            "technology": {
+                "title": "Advanced Technology",
+                "description": "Using the latest printing and scanning technologies available in the market"
+            },
+            "quality": {
+                "title": "Quality Guaranteed",
+                "description": "Committed to the best product quality and after-sales service"
+            },
+            "support": {
+                "title": "24/7 Support",
+                "description": "Technical team ready to support customers at all times"
+            }
+        },
+        "stats": {
+            "years": "Years of experience",
+            "customers": "Customers",
+            "projects": "Completed projects",
+            "support": "Technical support"
+        }
+    },
+    "feedback": {
+        "title": "What our customers say about us",
+        "description": "Thousands of customers have trusted and been satisfied with our services"
+    },
+    "contact": {
+        "title": "Free consultation contact",
+        "description": "Leave your information to get consultation and the best quote",
+        "info": "Contact information",
+        "address": "Address",
+        "hotline": "Hotline",
+        "email": "Email",
+        "hours": "Working hours",
+        "form": {
+            "name": "Full name",
+            "email": "Email",
+            "phone": "Phone number",
+            "message": "Consultation content",
+            "submit": "Send consultation request",
+            "namePlaceholder": "Enter your full name",
+            "emailPlaceholder": "Enter your email",
+            "phonePlaceholder": "Enter phone number",
+            "messagePlaceholder": "Describe your needs in detail..."
+        }
+    },
+    "footer": {
+        "description": "Trusted partner in printing and advertising equipment. We are committed to providing high-quality products and dedicated service.",
+        "quickLinks": "Quick Links",
+        "services": "Services",
+        "contactInfo": "Contact Information",
+        "location": "Showroom location",
+        "copyright": "© 2024 Scan Solution. All rights reserved. | Designed by Scan Solution Team"
+    },
+    "notFound": {
+        "title": "Oops! Page not found",
+        "description": "The page you are looking for may have been moved, deleted, or never existed. Go back to the homepage to explore our amazing products.",
+        "goHome": "🏠 Go Home",
+        "viewProducts": "🛍️ View Products",
+        "usefulLinks": "Useful Links",
+        "errorCode": "Error Code:"
+    }
+}

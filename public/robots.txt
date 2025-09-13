@@ -1,0 +1,12 @@
+# robots.txt for the site
+# Allow all crawlers by default. Update the Sitemap URL to your real domain.
+
+User-agent: *
+Disallow:
+
+# Uncomment and adjust if you want to block specific paths
+# Disallow: /api/
+# Disallow: /admin/
+
+# Specify your sitemap (replace example.com with your domain)
+Sitemap: https://example.com/sitemap.xml

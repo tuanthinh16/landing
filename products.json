@@ -1,0 +1,130 @@
+[
+    {
+        "_id": "507f1f77bcf86cd799439011",
+        "name": "Máy Scanner 3D Professional",
+        "description": "Máy scan 3D độ phân giải cao cho in ấn quảng cáo chuyên nghiệp, tốc độ xử lý nhanh.",
+        "price": 15000000,
+        "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500&h=400&fit=crop",
+        "category": "scanner",
+        "featured": true,
+        "rating": 4.8,
+        "features": [
+            "Độ phân giải cao 4K",
+            "Tốc độ scan nhanh",
+            "Hỗ trợ đa định dạng",
+            "Kết nối WiFi"
+        ]
+    },
+    {
+        "_id": "507f1f77bcf86cd799439012",
+        "name": "Máy In Khổ Lớn A0 UV",
+        "description": "Máy in UV khổ lớn A0, chất lượng màu sắc tuyệt vời, phù hợp mọi vật liệu.",
+        "price": 25000000,
+        "image": "https://images.unsplash.com/photo-1563207153-f403bf289096?w=500&h=400&fit=crop",
+        "category": "printer",
+        "featured": true,
+        "rating": 4.9,
+        "features": [
+            "In khổ A0",
+            "Công nghệ UV",
+            "Màu sắc sống động",
+            "Bền màu lâu dài"
+        ]
+    },
+    {
+        "_id": "507f1f77bcf86cd799439013",
+        "name": "Máy Cắt Laser Precision",
+        "description": "Máy cắt laser độ chính xác cao cho quảng cáo và trang trí nội thất.",
+        "price": 35000000,
+        "image": "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?w=500&h=400&fit=crop",
+        "category": "multifunction",
+        "featured": true,
+        "rating": 4.7,
+        "features": [
+            "Cắt laser chính xác",
+            "Đa chất liệu",
+            "Kiểm soát tự động",
+            "An toàn cao"
+        ]
+    },
+    {
+        "_id": "507f1f77bcf86cd799439014",
+        "name": "Máy In Decal Nhiệt",
+        "description": "Máy in decal nhiệt chuyên dụng cho áo thun và vải.",
+        "price": 8000000,
+        "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=500&h=400&fit=crop",
+        "category": "printer",
+        "featured": false,
+        "rating": 4.5,
+        "features": [
+            "In trên vải",
+            "Nhiệt độ ổn định",
+            "Dễ sử dụng",
+            "Tiết kiệm điện"
+        ]
+    },
+    {
+        "_id": "507f1f77bcf86cd799439015",
+        "name": "Máy Scan Phẳng A3",
+        "description": "Máy scan phẳng A3 độ phân giải 4800dpi.",
+        "price": 5500000,
+        "image": "https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=500&h=400&fit=crop",
+        "category": "scanner",
+        "featured": false,
+        "rating": 4.3,
+        "features": [
+            "Scan khổ A3",
+            "4800 DPI",
+            "Tốc độ nhanh",
+            "Giao diện đơn giản"
+        ]
+    },
+    {
+        "_id": "507f1f77bcf86cd799439016",
+        "name": "Máy In Ép Ly",
+        "description": "Máy in ép ly chuyên nghiệp cho quà tặng.",
+        "price": 3200000,
+        "image": "https://images.unsplash.com/photo-1588200908342-23b585c03e26?w=500&h=400&fit=crop",
+        "category": "printer",
+        "featured": false,
+        "rating": 4.2,
+        "features": [
+            "In trên ly",
+            "Ép nhiệt đều",
+            "Thiết kế nhỏ gọn",
+            "Dễ vận hành"
+        ]
+    },
+    {
+        "_id": "507f1f77bcf86cd799439017",
+        "name": "Máy Cắt Vinyl Plotter",
+        "description": "Máy cắt vinyl plotter cho sticker và decal.",
+        "price": 12000000,
+        "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=500&h=400&fit=crop",
+        "category": "multifunction",
+        "featured": true,
+        "rating": 4.6,
+        "features": [
+            "Cắt vinyl chính xác",
+            "Hỗ trợ nhiều kích thước",
+            "Phần mềm chuyên dụng",
+            "Bảo hành 2 năm"
+        ]
+    },
+    {
+        "_id": "507f1f77bcf86cd799439018",
+        "name": "Máy In Sublimation A1",
+        "description": "Máy in sublimation khổ A1 cho vải polyester.",
+        "price": 18000000,
+        "image": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=500&h=400&fit=crop",
+        "category": "printer",
+        "featured": false,
+        "rating": 4.4,
+        "features": [
+            "In sublimation",
+            "Khổ A1",
+            "Chuyên vải polyester",
+            "Màu sắc bền đẹp"
+        ]
+    }
+]

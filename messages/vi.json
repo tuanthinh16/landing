@@ -1,0 +1,119 @@
+{
+    "nav": {
+        "home": "Trang chủ",
+        "about": "Giới thiệu",
+        "products": "Sản phẩm",
+        "admin": "Quản trị",
+        "contacts": "Liên hệ"
+    },
+    "hero": {
+        "title": "Scan Solution",
+        "subtitle": "Đối tác tin cậy trong lĩnh vực thiết bị in ấn & quảng cáo",
+        "description": "Công nghệ tiên tiến - Chất lượng vượt trội",
+        "exploreProducts": "Khám phá sản phẩm",
+        "learnMore": "Tìm hiểu thêm",
+        "stats": {
+            "years": "Năm kinh nghiệm",
+            "customers": "Khách hàng tin tưởng",
+            "support": "Hỗ trợ kỹ thuật"
+        }
+    },
+    "products": {
+        "title": "Sản phẩm của chúng tôi",
+        "subtitle": "Khám phá bộ sưu tập thiết bị in ấn và quảng cáo chất lượng cao",
+        "featured": "Sản phẩm nổi bật",
+        "featuredDescription": "Khám phá những thiết bị in ấn tiên tiến nhất với công nghệ hàng đầu",
+        "viewDetails": "Xem chi tiết",
+        "buyNow": "Mua ngay",
+        "search": "Tìm kiếm sản phẩm...",
+        "searchPlaceholder": "Tìm kiếm theo tên sản phẩm...",
+        "noResults": {
+            "title": "Không tìm thấy sản phẩm",
+            "description": "Thử tìm kiếm với từ khóa khác hoặc xem tất cả sản phẩm"
+        },
+        "allProducts": "Tất cả sản phẩm",
+        "ourProducts": "Sản phẩm của chúng tôi",
+        "categories": {
+            "all": "Tất cả",
+            "scanner": "Máy Scanner",
+            "printer": "Máy In",
+            "multifunction": "Đa chức năng"
+        }
+    },
+    "gallery": {
+        "title": "Gallery Sản Phẩm Nổi Bật",
+        "description": "Khám phá những hình ảnh thực tế về thiết bị và quy trình làm việc của chúng tôi",
+        "pause": "Tạm dừng",
+        "auto": "Tự động",
+        "stats": {
+            "projects": "Dự án hoàn thành",
+            "equipment": "Thiết bị hiện đại",
+            "support": "Hỗ trợ kỹ thuật",
+            "satisfaction": "Hài lòng khách hàng"
+        }
+    },
+    "about": {
+        "title": "Về Scan Solution",
+        "description": "Chúng tôi chuyên cung cấp các thiết bị in ấn quảng cáo chất lượng cao với hơn 10 năm kinh nghiệm trong ngành.",
+        "features": {
+            "technology": {
+                "title": "Công nghệ tiên tiến",
+                "description": "Sử dụng những công nghệ in ấn và scan mới nhất trên thị trường"
+            },
+            "quality": {
+                "title": "Chất lượng đảm bảo",
+                "description": "Cam kết chất lượng sản phẩm và dịch vụ hậu mãi tốt nhất"
+            },
+            "support": {
+                "title": "Hỗ trợ 24/7",
+                "description": "Đội ngũ kỹ thuật sẵn sàng hỗ trợ khách hàng mọi lúc"
+            }
+        },
+        "stats": {
+            "years": "Năm kinh nghiệm",
+            "customers": "Khách hàng",
+            "projects": "Dự án hoàn thành",
+            "support": "Hỗ trợ kỹ thuật"
+        }
+    },
+    "feedback": {
+        "title": "Khách hàng nói gì về chúng tôi",
+        "description": "Hàng nghìn khách hàng đã tin tưởng và hài lòng với dịch vụ của chúng tôi"
+    },
+    "contact": {
+        "title": "Liên hệ tư vấn miễn phí",
+        "description": "Để lại thông tin để được tư vấn và báo giá tốt nhất",
+        "info": "Thông tin liên hệ",
+        "address": "Địa chỉ",
+        "hotline": "Hotline",
+        "email": "Email",
+        "hours": "Giờ làm việc",
+        "form": {
+            "name": "Họ và tên",
+            "email": "Email",
+            "phone": "Số điện thoại",
+            "message": "Nội dung tư vấn",
+            "submit": "Gửi yêu cầu tư vấn",
+            "namePlaceholder": "Nhập họ và tên của bạn",
+            "emailPlaceholder": "Nhập email của bạn",
+            "phonePlaceholder": "Nhập số điện thoại",
+            "messagePlaceholder": "Mô tả chi tiết nhu cầu của bạn..."
+        }
+    },
+    "footer": {
+        "description": "Đối tác tin cậy trong lĩnh vực thiết bị in ấn và quảng cáo. Chúng tôi cam kết mang đến sản phẩm chất lượng cao và dịch vụ tận tâm.",
+        "quickLinks": "Liên kết nhanh",
+        "services": "Dịch vụ",
+        "contactInfo": "Thông tin liên hệ",
+        "location": "Vị trí showroom",
+        "copyright": "© 2024 Scan Solution. All rights reserved. | Thiết kế bởi Scan Solution Team"
+    },
+    "notFound": {
+        "title": "Oops! Trang không tồn tại",
+        "description": "Trang bạn đang tìm kiếm có thể đã được di chuyển, xóa hoặc không bao giờ tồn tại. Hãy quay lại trang chủ để khám phá các sản phẩm tuyệt vời của chúng tôi.",
+        "goHome": "🏠 Về trang chủ",
+        "viewProducts": "🛍️ Xem sản phẩm",
+        "usefulLinks": "Liên kết hữu ích",
+        "errorCode": "Error Code:"
+    }
+}

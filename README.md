@@ -20,6 +20,87 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Database Setup
+
+### Environment Variables
+
+Create a `.env.local` file in the root directory with your MongoDB Atlas connection details and email configuration:
+
+```env
+# Database
+MONGODB_USERNAME=your_username
+MONGODB_PASSWORD=your_password
+MONGODB_CLUSTER=your_cluster.mongodb.net
+MONGODB_DATABASE=your_database_name
+JWT_SECRET=your_jwt_secret
+
+# Email Configuration (SMTP)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=your_email@gmail.com
+SMTP_PASS=your_app_password
+BUSINESS_EMAIL=contact@scansolution.vn
+```
+
+### Seeding Data
+
+To seed the database with initial data:
+
+1. **Users**: Use the existing `scripts/seed.js` for user data
+2. **Products**: Use the provided `scripts/seed-products.js` for product data
+3. **Newsletter Subscribers**: Use the provided `scripts/seed-newsletter.js` for newsletter data
+
+```bash
+# Install dependencies if needed
+npm install dotenv
+
+# Seed users
+node scripts/seed.js
+
+# Seed products
+node scripts/seed-products.js
+
+# Seed newsletter subscribers
+node scripts/seed-newsletter.js
+```
+
+Alternatively, you can manually import the JSON files directly into MongoDB:
+
+- `sample-users.json` for users collection
+- `products.json` for products collection
+
+## Product Detail Page Features
+
+The product detail page (`/products/[id]`) includes:
+
+### Core Features
+- **Image Gallery**: Multiple product images with thumbnail navigation
+- **Product Information**: Name, price, rating, description, and features
+- **Related Products**: Automatically shows similar products
+- **Customer Reviews**: Mock customer comments with ratings
+- **Responsive Design**: Optimized for desktop and mobile
+
+### Consultation System
+- **Consultation Form**: Contact form for product inquiries
+- **Email Notifications**: Automatic emails sent to both business and customer
+- **Mobile Fixed Button**: Always-visible consultation button on mobile devices
+
+### Email Configuration
+The consultation system requires SMTP configuration in your `.env.local` file:
+
+```env
+BUSINESS_EMAIL=your-business@email.com
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your-email@gmail.com
+SMTP_PASS=your-app-password
+```
+
+### API Endpoints
+- **GET `/api/products/[id]`**: Fetch individual product details
+- **POST `/api/consultation`**: Handle consultation form submissions
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
